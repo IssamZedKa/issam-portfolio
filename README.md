@@ -9,9 +9,5 @@ Shopify & e-commerce assistant from Casablanca, Morocco.
 - Product photo editing & background removal
 - Customer service & e-commerce support
 
-## Currently learning
-- GitHub & version control
-- Shopify theme basics (Liquid / CSS)
-
 ## Work with me
 - Fiverr: https://www.fiverr.com/issam_zedka
